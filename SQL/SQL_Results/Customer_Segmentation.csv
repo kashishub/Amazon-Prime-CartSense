@@ -1,0 +1,7 @@
+customer_segment,session_count,total_cart_value
+Purchasers,332,74307.9
+Browsers,317,0
+Mid-value Abandoners,165,13503.14
+Low-value Abandoners,135,3866.61
+High-value Abandoners,27,43722.98
+Unclassified - Missing Value,9,Null
